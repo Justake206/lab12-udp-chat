@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UdpChat", "UdpChat\UdpChat.vcxproj", "{E167994A-2EED-4640-9A4F-9E92C864D27E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E167994A-2EED-4640-9A4F-9E92C864D27E}.Debug|x64.ActiveCfg = Debug|x64
+		{E167994A-2EED-4640-9A4F-9E92C864D27E}.Debug|x64.Build.0 = Debug|x64
+		{E167994A-2EED-4640-9A4F-9E92C864D27E}.Release|x64.ActiveCfg = Release|x64
+		{E167994A-2EED-4640-9A4F-9E92C864D27E}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {698FC36E-A8FA-4F9A-B172-8F0FD8116F55}
+	EndGlobalSection
+EndGlobal
