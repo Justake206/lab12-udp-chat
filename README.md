@@ -56,7 +56,7 @@
 
 ## Структура проекта
 
-```text
+```
 UdpChat/
 ├── .gitignore
 ├── README.md
@@ -67,6 +67,7 @@ UdpChat/
 ├── udpchat.h / .cpp           ← сетевой слой (два сокета, broadcast, JSON-пакеты)
 ├── mainwindow.h / .cpp        ← UI: форма, список соседей, чат, лог
 └── screenshots/
+```
 
 Проверка сценариев
 Запуск двух экземпляров.
